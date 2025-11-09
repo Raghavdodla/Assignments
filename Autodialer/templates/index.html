@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autodialer – AI Call Simulator</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+    <div class="container py-5">
+        <h1 class="text-center mb-4 text-primary fw-bold">Autodialer – AI Call Simulator</h1>
+
+        <div class="row g-4">
+            <!-- AI Prompt Form -->
+            <div class="col-md-6">
+                <div class="card shadow-sm border-0">
+                    <div class="card-body">
+                        <h5 class="card-title text-success">AI Prompt</h5>
+                        <p class="text-muted small">Try saying things like “Make a call to 9876543210”.</p>
+                        <form action="/ai" method="POST">
+                            <div class="mb-3">
+                                <textarea name="ai_prompt" class="form-control" rows="3" placeholder="Enter your AI instruction here..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-success w-100">Submit Prompt</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bulk Simulation Form -->
+            <div class="col-md-6">
+                <div class="card shadow-sm border-0">
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Bulk Number Simulation</h5>
+                        <p class="text-muted small">Paste up to 100 numbers (10 digits each, one per line).</p>
+                        <form action="/simulate" method="POST">
+                            <div class="mb-3">
+                                <textarea name="numbers" class="form-control" rows="5" placeholder="Enter 10-digit numbers here..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">Simulate Calls</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-4">
+            <a href="/results" class="btn btn-outline-dark">View Call Logs</a>
+        </div>
+    </div>
+</body>
+</html>
